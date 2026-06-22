@@ -32,33 +32,36 @@ HONORS=Critical Language Scholarship (Hindi), Young Envoys Scholarship
 ### Sharecast Initiative — Strategy & Insights Analyst Intern
 LOCATION=Minneapolis, MN
 DATES=Jun 2025 — Aug 2025
-BULLET_1=Analyzed survey data from 10,000+ respondents in R; surfaced demographic and behavioral trends for national public-opinion reports and executive-ready narratives.
-BULLET_2=Designed and deployed 3 interactive Power BI dashboards and 10+ visual reports; improved accessibility of insights and reduced analysis time about 30%.
-BULLET_3=Cleaned and validated 1,200+ survey responses with R scripts; raised dataset integrity for reliable performance and client reporting.
+BULLET_1=Analyzed survey data from 10,000+ respondents in R to identify demographic and behavioral trends that informed two national public opinion reports.
+BULLET_2=Built 3 interactive Power BI dashboards and 10+ visual reports, improving data accessibility and cutting analysis time by 30%.
+BULLET_3=Cleaned and validated 1,200+ survey responses with R scripts, improving overall data accuracy by 15%.
+BULLET_4=Produced 15+ charts and visualizations in R (ggplot2) that were featured in two national reports.
 
-### Eternal Dharma Inc. (satyam.app) — Founder & CEO
+### Eternal Dharma Inc. (satyam.app) — Founder
 LOCATION=Minneapolis, MN
-DATES=Jan 2025 — May 2026
-BULLET_1=Founded and scaled cross-platform product; exited via acquisition — validating positioning, capital efficiency, and go-to-market execution.
-BULLET_2=Raised $10,000 pre-seed from angel investors; owned budgeting, roadmap alignment, and resource allocation across a 10-person cross-functional team.
-BULLET_3=Launched to early adopters with initial revenue; integrated AI capabilities to support retention and growth strategy.
+DATES=Jan 2025 — Present
+BULLET_1=Founded and built a cross-platform iOS and Android application; raised $10,000 in pre-seed funding from angel investors.
+BULLET_2=Integrated 5 AI models to drive personalization and improve user retention.
+BULLET_3=Led a 10-person cross-functional team across product, budgeting, and operations.
+BULLET_4=Launched to early adopters, generating initial revenue and validating product-market fit.
 
-### SEVA (sevatheworld.org) — President
+### SEVA (sevatheworld.org) — Founder & President
 LOCATION=Minneapolis, MN
 DATES=Sep 2023 — Present
-BULLET_1=Secured $30,000+ through grants, donor outreach, and fundraising; obtained 501(c)(3) status to expand long-term funding and compliance posture.
-BULLET_2=Built partnerships with international research institutes; led 50+ members through strategic planning, cost reduction initiatives (targeting ~96% water-system cost reduction), and operations.
-BULLET_3=Presented water purification research at an international science conference; engaged global researchers and practitioners.
+BULLET_1=Founded and lead a 50+ member nonprofit developing sustainable solutions to Nepal's water crisis.
+BULLET_2=Secured $30,000+ through grants, donor outreach, and fundraising; obtained 501(c)(3) status to expand grant and long-term funding eligibility.
+BULLET_3=Partnered with two international research institutes on cost-effective water systems, with initiatives targeting a 96% reduction in system costs.
+BULLET_4=Presented SEVA's water purification device at an international science conference.
 
 ### African Student Union — Treasurer
 DATES=Sep 2022 — May 2023
-BULLET_1=Managed a $15,000+ budget with transparent controls and reporting for large-scale campus programming (2,000+ attendees).
-BULLET_2=Led legal and financial workstreams toward 501(c)(3) nonprofit status to unlock additional funding streams.
+BULLET_1=Managed a $15,000+ budget with transparent oversight; led the legal and financial process to secure 501(c)(3) status.
+BULLET_2=Organized 5 cultural events with 2,000+ attendees, fostering campus community engagement.
 
-### Lions Club — Vice President
+### Lions Club — Vice-President
 DATES=Sep 2022 — May 2023
-BULLET_1=Coordinated volunteer programs and community events; grew attendance through partnerships and outreach (~70% YoY).
-BULLET_2=Led fundraising efforts that increased donations about 35% to support local shelters.
+BULLET_1=Managed 20 volunteers and spearheaded fundraising that increased donations by 35%.
+BULLET_2=Distributed 150+ sweaters to shelters; grew event attendance 70% YoY via social outreach.
 
 ## Projects (highlights — analytical, financial, and leadership outcomes)
 

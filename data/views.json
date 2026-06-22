@@ -21,12 +21,17 @@
         ]
       },
       {
-        "heading": "Entrepreneurship",
+        "heading": "Projects",
         "items": [
           {
             "icon": "briefcase",
-            "title": "Founder & CEO",
-            "meta": "Eternal Dharma Inc. (satyam.app) · Jan 2025 — May 2026"
+            "title": "Founder",
+            "meta": "Eternal Dharma Inc. (satyam.app) · Jan 2025 — Present"
+          },
+          {
+            "icon": "heart",
+            "title": "Founder & President",
+            "meta": "SEVA (sevatheworld.org) · Sep 2023 — Present"
           }
         ]
       },
@@ -41,16 +46,6 @@
         ]
       },
       {
-        "heading": "Nonprofit leadership",
-        "items": [
-          {
-            "icon": "heart",
-            "title": "President",
-            "meta": "SEVA (sevatheworld.org) · Sep 2023 — Present"
-          }
-        ]
-      },
-      {
         "heading": "Campus leadership",
         "items": [
           {
@@ -60,7 +55,7 @@
           },
           {
             "icon": "users",
-            "title": "Vice President",
+            "title": "Vice-President",
             "meta": "Lions Club · Sep 2022 — May 2023"
           }
         ]
